@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875898380019",
+    "project_id": "fir-signin-83a29",
+    "storage_bucket": "fir-signin-83a29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875898380019:android:44ee93e0adbedd87aca186",
+        "android_client_info": {
+          "package_name": "com.example.app_regista"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8Vuat1a8IzPGeoGh_iSrT0s6VlJHW198"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
